@@ -7,7 +7,7 @@
 <title>Insert title here</title>
 </head>
 <body>
-  <!-- ****** Top Header Area Start ****** -->
+<!-- ****** Top Header Area Start ****** -->
     <div class="top_header_area">
         <div class="container">
             <div class="row">
@@ -88,7 +88,8 @@
                                     <div class="dropdown-menu" aria-labelledby="yummyDropdown">
                                         <a class="dropdown-item" href="../food/list.do">맛집 목록</a>
                                         <%-- 지도 이용 --%>
-                                        <a class="dropdown-item" href="archive.html">맛집 검색</a>
+                                        <a class="dropdown-item" href="archive.html">맛집 찾기</a>
+                                 
                                         <a class="dropdown-item" href="single.html">맛집 예약</a>
                                         <%-- 네이버 카페 / 블로그 : 형태소 분석 --%>
                                         <a class="dropdown-item" href="single.html">맛집 추천</a>
@@ -98,8 +99,9 @@
                                     <a class="nav-link dropdown-toggle" href="#" id="yummyDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">레시피</a>
                                     <div class="dropdown-menu" aria-labelledby="yummyDropdown">
                                         <a class="dropdown-item" href="index.html">레시피 목록</a>
-                                        <%-- 지도 이용 --%>
+                                        
                                         <a class="dropdown-item" href="archive.html">쉐프</a>
+                                 
                                         <a class="dropdown-item" href="single.html">레시피 등록</a>
                                         <%-- 네이버 카페 / 블로그 : 형태소 분석 --%>
                                         <a class="dropdown-item" href="single.html">레시피 검색</a>
@@ -108,9 +110,10 @@
                                 <li class="nav-item dropdown">
                                     <a class="nav-link dropdown-toggle" href="#" id="yummyDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">스토어</a>
                                     <div class="dropdown-menu" aria-labelledby="yummyDropdown">
-                                        <a class="dropdown-item" href="index.html">전체 상품</a>
+                                        <a class="dropdown-item" href="../goods/list.do">전체 상품</a>
                                         <%-- 지도 이용 --%>
                                         <a class="dropdown-item" href="archive.html">신상품</a>
+                                 
                                         <a class="dropdown-item" href="single.html">베스트 상품</a>
                                         <%-- 네이버 카페 / 블로그 : 형태소 분석 --%>
                                         <a class="dropdown-item" href="single.html">특가 상품</a>
@@ -122,6 +125,7 @@
                                         <a class="dropdown-item" href="index.html">공지사항</a>
                                         <%-- 지도 이용 --%>
                                         <a class="dropdown-item" href="archive.html">자유게시판</a>
+                                 
                                         <a class="dropdown-item" href="single.html">묻고답하기</a>
                                         <%-- 네이버 카페 / 블로그 : 형태소 분석 --%>
                                         <a class="dropdown-item" href="single.html">후기게시판</a>
@@ -136,6 +140,7 @@
                                 <li class="nav-item">
                                     <a class="nav-link" href="archive.html">마이페이지</a>
                                 </li>
+                                
                             </ul>
                         </div>
                     </nav>

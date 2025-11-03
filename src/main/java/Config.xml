@@ -7,9 +7,9 @@
   <!-- 
       getConnection() / disConnection()
    -->
-   <typeAliases>
-     <typeAlias type="com.sist.vo.FoodVO" alias="FoodVO"/>
-   </typeAliases>
+  <typeAliases>
+    <typeAlias type="com.sist.vo.FoodVO" alias="FoodVO"/>
+  </typeAliases>
   <environments default="develpoment">
     <environment id="develpoment">
       <transactionManager type="JDBC"/><!-- AutoCommit/AutoRollback -->
@@ -22,6 +22,7 @@
     </environment>
   </environments>
   <mappers>
-	<mapper resource="com/sist/mapper/food-mapper.xml"/>
+    <mapper resource="com/sist/mapper/food-mapper.xml"/>
+    <mapper resource="com/sist/mapper/main-mapper.xml"/>
   </mappers>
 </configuration>
