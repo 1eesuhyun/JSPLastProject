@@ -23,6 +23,8 @@
     <typeAlias type="com.sist.vo.ReserveVO" alias="ReserveVO"/>
     <typeAlias type="com.sist.vo.ReviewVO" alias="ReviewVO"/>
     <typeAlias type="com.sist.vo.CartVO" alias="CartVO"/>
+    <typeAlias type="com.sist.vo.NoticeVO" alias="NoticeVO"/>
+    <typeAlias type="com.sist.vo.OrdersVO" alias="OrdersVO"/>
   </typeAliases>
   <environments default="develpoment">
     <environment id="develpoment">
@@ -51,5 +53,6 @@
     <mapper resource="com/sist/mapper/admin-mapper.xml"/>
     <mapper resource="com/sist/mapper/review-mapper.xml"/>
     <mapper resource="com/sist/mapper/cart-mapper.xml"/>
+    <mapper resource="com/sist/mapper/notice-mapper.xml"/>
   </mappers>
 </configuration>

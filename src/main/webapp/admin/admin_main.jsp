@@ -5,8 +5,9 @@
 <head>
 <meta charset="UTF-8">
 <title>관리자 페이지</title>
-<link rel="stylesheet" href="css/adminMain.css">
 <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<link rel="stylesheet" href="css/adminMain.css">
+
 <style>
 
 body {
@@ -196,7 +197,8 @@ body {
   <header class="admin-header">
     <h1>관리자 페이지</h1>
     <div class="admin-user">
-      <span>${sessionScope.name }(${sessionScope.admin=='y'?"관리자":"일반사용자" })님 환영합니다</span>
+      <span>${sessionScope.name }
+      (${sessionScope.admin=='y'?"관리자":"일반사용자"})님 환영합니다</span>
       <button onclick="location.href='../member/logout.do'">로그아웃</button>
     </div>
   </header>
@@ -204,17 +206,16 @@ body {
   <!-- 🔹 좌측 메뉴 -->
   <aside class="admin-sidebar">
     <ul>
-      <li class="active"><a href="admin_main.do">대시보드</a></li>
+      <li class="active"><a href="adminMain.jsp">대시보드</a></li>
       <li><a href="memberList.jsp">회원관리</a></li>
-      <li><a href="orderList.jsp">주문관리</a></li>
+      <li><a href="../admin/notice_list.do">공지관리</a></li>
       <li><a href="../admin/admin_reserve.do">예약관리</a></li>
-      <li><a href="boardManage.jsp">묻고답하기</a></li>
-      <li><a href="../main/main.do">통계관리</a></li>
-      
+      <li><a href="boardManage.jsp">묻고답하기관리</a></li>
+      <li><a href="stats.jsp">통계관리</a></li>
     </ul>
   </aside>
 
- <jsp:include page="${admin_jsp }"></jsp:include>
+  <jsp:include page="${admin_jsp }"></jsp:include>
 </div>
 
 </body>

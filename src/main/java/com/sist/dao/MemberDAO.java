@@ -104,4 +104,18 @@ public class MemberDAO {
       }
       return vo;
    }
+   public static MemberVO memberInfoData(String id)
+   {
+	   MemberVO vo=null;
+	   try
+	   {
+		   SqlSession session=ssf.openSession();
+		   vo=session.selectOne("memberInfoData",id);
+		   session.close();
+	   }catch(Exception ex)
+	   {
+		   ex.printStackTrace();
+	   }
+	   return vo;
+   }
 }
